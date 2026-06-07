@@ -1,0 +1,71 @@
+/* ===== استایل‌های اختصاصی پنل ادمین ===== */
+
+/* لاگین */
+.admin-login-bg {
+    background-color: #050505;
+    position: relative;
+    overflow: hidden;
+}
+.admin-login-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(76, 29, 149, 0.2), rgba(30, 58, 138, 0.2));
+    pointer-events: none;
+}
+
+/* سایدبار ثابت */
+.admin-sidebar {
+    width: 18rem;
+    background: #09090b;
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+    position: fixed;
+    height: 100%;
+    right: 0;
+    top: 0;
+    overflow-y: auto;
+    z-index: 20;
+    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.3);
+}
+
+/* محتوای اصلی - با احتساب فضای سایدبار */
+.admin-main {
+    flex: 1;
+    margin-right: 18rem;
+    padding: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .admin-main { padding: 3rem; }
+}
+
+/* انیمیشن مودال */
+.admin-modal-enter {
+    animation: adminModalIn 0.3s ease-out;
+}
+@keyframes adminModalIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* کارت آیتم با هاور آرام */
+.admin-card {
+    transition: border-color 0.3s ease;
+}
+.admin-card:hover {
+    border-color: rgba(139, 92, 246, 0.3);
+}
+.admin-card img {
+    transition: transform 0.5s ease;
+}
+.admin-card:hover img {
+    transform: scale(1.1);
+}
+
+/* دکمه refresh با چرخش */
+.admin-refresh-btn {
+    transition: transform 0.5s ease, background-color 0.3s ease;
+}
+.admin-refresh-btn:hover {
+    transform: rotate(180deg);
+}

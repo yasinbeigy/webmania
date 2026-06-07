@@ -1,0 +1,15 @@
+/* ===== استایل‌های اختصاصی صفحه تماس / فرم همکاری ===== */
+.contact-step-bar {
+    transition: background-color 0.3s ease;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    transition: border-color 0.2s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    outline: none;
+}

@@ -1,0 +1,13 @@
+/* ===== استایل‌های اختصاصی صفحه خانه ===== */
+/* بیشتر طراحی روی Tailwind است؛ اینجا فقط ترفندهای خاص صفحه home */
+
+.home-perspective { perspective: 1000px; }
+
+/* کارت قالب با چرخش 3D - برای بخش معرفی قالب‌ها */
+.template-card-3d {
+    transform: rotateY(-12deg) rotateX(5deg);
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.template-card-3d:hover {
+    transform: rotateY(0) rotateX(0);
+}
